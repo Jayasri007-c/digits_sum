@@ -15,3 +15,12 @@ int main() {
     printf("Sum of digits = %d\n", sum);
     return 0;
 }
+
+/*
+
+Example:
+
+Input: 7845
+Output: 24
+
+*/
